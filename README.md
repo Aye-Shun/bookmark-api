@@ -10,7 +10,7 @@ Python 3.11+. From this folder:
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-uvicorn app:app --reload
+uvicorn app.main:app --reload
 ```
 
 On Windows, activate with `.venv\Scripts\activate`. Open [localhost:8000/docs](http://127.0.0.1:8000/docs) to try the routes.
@@ -26,7 +26,7 @@ curl 'http://127.0.0.1:8000/bookmarks?tag=python&limit=10'
 
 ## A few details
 
-`app.py` holds the schemas, routes, and queries. Each request opens its own connection. URLs must use HTTP/HTTPS; normalized duplicates return 409. A missing ID returns 404. Tag filters match exactly, including case.
+The code lives in the `app` package: `schemas.py` for models, `routers/` for routes, and `repository.py` for the SQL. Each request opens its own connection. URLs must use HTTP/HTTPS; normalized duplicates return 409. A missing ID returns 404. Tag filters match exactly, including case.
 
 The default file is `bookmarks.db`. Set `BOOKMARK_DB` to another path in an existing directory. There are no accounts or authentication, so keep this local. `/health` doesn't check the database.
 
