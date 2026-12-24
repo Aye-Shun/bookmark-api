@@ -84,6 +84,6 @@ pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
-They use temporary databases and take a couple of seconds. `tests/test_upgrade.py` covers version 1 files, including an upgrade that fails halfway. GitHub Actions runs everything on Python 3.11 and 3.13.
+They use temporary databases and take a couple of seconds. `tests/test_upgrade.py` covers version 1 files, including an upgrade that fails halfway. GitHub Actions runs everything on Python 3.11, 3.13 and 3.14.
 
 [MIT](LICENSE)
