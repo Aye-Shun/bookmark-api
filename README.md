@@ -2,6 +2,8 @@
 
 An HTTP API for saving links and finding them again by tag or by searching the title and URL. It's written with FastAPI, and the data lives in one SQLite file.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg"><img src="docs/overview-light.svg" alt="The API's seven routes, next to a request for bookmarks tagged python in title order and the three bookmarks it returns."></picture>
+
 ## Run it
 
 You need Python 3.11 or newer. From this folder:
